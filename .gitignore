@@ -1,0 +1,14 @@
+.env
+.secrets/
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# 테스트 스크래치 / 대용량·서드파티 산출물 (공개 repo 제외)
+*.pdf
+examples/
